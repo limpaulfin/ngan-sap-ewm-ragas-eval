@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "total": 36,
+    "judge": "gpt-4o-mini",
+    "metrics": [
+      "faithfulness",
+      "answer_relevance"
+    ],
+    "threshold": 0.7,
+    "ts": "2026-04-08 13:40:44"
+  },
+  "scores": [
+    {
+      "question": "Storage Type là gì",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a clear and accurate definition of 'Storage Type' as described in the context. It explains that a storage type is a four-character code representing various physical and logical areas within a warehouse, aligning with the context's explanation of its characteristics and importance in warehouse management. The answer is fully grounded in the context provided.",
+      "relev_reason": "The answer directly addresses the question 'Storage Type là gì' by providing a clear definition and explanation of what a storage type is, including its significance in warehouse management and its role in systems like SAP EWM."
+    },
+    {
+      "question": "Storage Section là gì",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a clear and detailed explanation of what a 'Storage Section' is within the context of SAP EWM, directly addressing the question. It describes its role in the warehouse structure, its importance for inventory management, and how it can be configured for various purposes, all of which are relevant to the provided context.",
+      "relev_reason": "The answer directly addresses the question by explaining what a 'Storage Section' is in the context of SAP EWM, detailing its purpose, configuration, and importance in warehouse management."
+    },
+    {
+      "question": "Storage Bin là gì",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer accurately describes what a storage bin is, including its physical location in a warehouse, the coordinate system used to identify it, and the additional attributes associated with it. This information is directly supported by the context provided, making the answer fully grounded.",
+      "relev_reason": "The answer directly addresses the question 'Storage Bin là gì' by providing a clear definition and explanation of what a storage bin is, including its characteristics and importance in warehouse management."
+    },
+    {
+      "question": "Handling Unit là gì",
+      "faithfulness": 0.8,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a clear definition of 'Handling Unit' in the context of SAP EWM, explaining its role in managing and tracking goods during storage and transportation. It references specific functionalities and benefits, which are relevant to the context of warehouse management. However, the context provided does not explicitly mention 'Handling Unit', which slightly reduces the grounding of the answer.",
+      "relev_reason": "The answer directly addresses the question 'Handling Unit là gì' by providing a clear definition and explanation of what a Handling Unit is in the context of SAP EWM, including its purpose and benefits."
+    },
+    {
+      "question": "Warehouse Task là gì",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a clear and accurate definition of 'Warehouse Task' within the context of SAP EWM, explaining its purpose, creation process, and relevance to warehouse operations. It is well-grounded in the provided context, which discusses warehouse management and tasks related to inventory handling.",
+      "relev_reason": "The answer directly addresses the question by explaining what a Warehouse Task is in the context of SAP EWM, detailing its purpose, creation process, and significance in warehouse operations."
+    },
+    {
+      "question": "Warehouse Order là gì",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a clear and accurate explanation of what a Warehouse Order is, directly referencing the context provided. It discusses its role in managing warehouse activities, its relationship to Warehouse Tasks, and how it contributes to logistics efficiency, all of which are supported by the context. The citations from the context further validate the information presented.",
+      "relev_reason": "The answer directly addresses the question 'Warehouse Order là gì' by providing a clear definition and explanation of what a Warehouse Order is in the context of SAP EWM, including its purpose and importance in warehouse management."
+    },
+    {
+      "question": "Sự khác biệt giữa Storage Type, Storage Section và Storage Bin là gì?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer clearly explains the differences between Storage Type, Storage Section, and Storage Bin in the context of SAP EWM, providing definitions and their roles in warehouse management. It is well-grounded in the context provided.",
+      "relev_reason": "The answer directly addresses the question by clearly explaining the differences between Storage Type, Storage Section, and Storage Bin in the context of SAP EWM. Each term is defined, and the relationships between them are articulated, providing a comprehensive understanding of the concepts."
+    },
+    {
+      "question": "Quy trình Goods Receipt từ nhà cung cấp vào kho EWM diễn ra như thế nào?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer is fully grounded in the context provided. It accurately describes the Goods Receipt process in EWM, detailing the steps involved from receiving goods to updating inventory in the ERP system. The explanation aligns with the context's emphasis on automation and efficiency in inventory management, and it references specific terms and processes mentioned in the context.",
+      "relev_reason": "The answer directly addresses the question about the Goods Receipt process from suppliers into the EWM warehouse by detailing the steps involved, including receiving goods, checking and confirming them, creating Warehouse Tasks, and updating inventory in the ERP system."
+    },
+    {
+      "question": "Hãy giải thích khái niệm Deconsolidation trong SAP EWM và khi nào cần sử dụng nó?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The explanation of the concept of Deconsolidation in SAP EWM is well-grounded in the context provided. It accurately describes the process of separating consolidated shipments into individual items for easier handling and distribution, which aligns with the operational goals of SAP EWM as mentioned in the context. Additionally, the reasoning for when to use Deconsolidation is relevant and supports the overall efficiency and accuracy in warehouse management, which is a key focus of SAP EWM.",
+      "relev_reason": "The answer directly addresses the question by explaining the concept of Deconsolidation in SAP EWM and providing specific scenarios when it is needed. It clearly outlines the process and its benefits, making it relevant and informative."
+    },
+    {
+      "question": "Wave Management giúp ích gì trong việc tối ưu hóa vận hành kho?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer is fully grounded in the context provided. It accurately describes how Wave Management in SAP EWM optimizes warehouse operations by grouping warehouse requests, controlling activities like picking, and improving overall efficiency. The details about the release of waves and the creation of related tasks align well with the context, demonstrating a clear understanding of the benefits of Wave Management.",
+      "relev_reason": "The answer directly addresses the question by explaining how Wave Management in SAP EWM optimizes warehouse operations through grouping warehouse requests, controlling activities like picking, and improving overall efficiency."
+    },
+    {
+      "question": "Làm thế nào để cấu hình một Putaway Strategy dựa trên trọng lượng và kích thước sản phẩm?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer is fully grounded in the context provided. It outlines the steps necessary to configure a Putaway Strategy based on product weight and size, referencing specific components such as Putaway Control Indicators (PACI) and Warehouse Process Types (WPT) that are mentioned in the context. Additionally, it emphasizes the importance of integrating these configurations with the overall EWM system, which aligns with the context's focus on detailed configuration for successful implementation.",
+      "relev_reason": "The answer directly addresses the question by providing a detailed explanation of how to configure a Putaway Strategy based on product weight and size in SAP EWM. It outlines the necessary steps, including identifying Putaway Control Indicators, configuring Warehouse Process Types, and utilizing the Post Processing Framework, which are all relevant to the question asked."
+    },
+    {
+      "question": "Phân biệt giữa Ad-hoc Movement và Replenishment.",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer clearly distinguishes between Ad-hoc Movement and Replenishment, providing definitions and explanations that are consistent with the context provided. It accurately describes Ad-hoc Movement as an immediate action requiring manual intervention and Replenishment as a planned process that can be automated, aligning with the details in the context about warehouse management in SAP EWM.",
+      "relev_reason": "The answer clearly distinguishes between Ad-hoc Movement and Replenishment, providing definitions and explanations for both concepts in the context of warehouse management in SAP EWM. It addresses the question directly and thoroughly."
+    },
+    {
+      "question": "Labor Management trong SAP EWM dùng để đo lường những chỉ số nào?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer is fully grounded in the context as it accurately describes the role of Labor Management in SAP EWM, including the measurement of productivity, working time, and employee performance in warehouse operations. It also mentions the system's capability to track task completion times and optimize workflows, which aligns with the information provided in the context.",
+      "relev_reason": "The answer directly addresses the question by explaining the key metrics measured by Labor Management in SAP EWM, including labor productivity, working time, and employee performance. It also discusses the system's capabilities in tracking task completion times and optimizing work processes, which are relevant to the question."
+    },
+    {
+      "question": "Giải thích quy trình Outbound Delivery Order trong kho.",
+      "faithfulness": 0.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provided discusses the Outbound Delivery Order process in SAP EWM, but the context given primarily focuses on the Inbound Delivery process. There is no relevant information in the context that directly supports the details about Outbound Delivery Order, making the answer not grounded in the provided context.",
+      "relev_reason": "The answer provides a detailed explanation of the Outbound Delivery Order process in a warehouse, specifically within the context of SAP EWM. It addresses the question by outlining the steps involved, including the creation of the sales order, the generation of the outbound delivery document, the processing of warehouse tasks, and the finalization of the goods issue. This comprehensive response directly answers the question asked."
+    },
+    {
+      "question": "Stock Removal Strategy dùng để làm gì",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer accurately describes the purpose of Stock Removal Strategy as outlined in the context. It explains how the strategy is used to determine where the system searches for stock and how it organizes that stock, which aligns with the information provided in the lesson overview and objectives.",
+      "relev_reason": "The answer directly addresses the question about the purpose of the Stock Removal Strategy by explaining its role in inventory management and how it optimizes the picking process in warehouses."
+    },
+    {
+      "question": "Làm sao để xử lý sai lệch tồn kho (Difference) trong quá trình Physical Inventory?",
+      "faithfulness": 0.8,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a relevant approach to handling inventory discrepancies during physical inventory, which aligns with the context of using SAP EWM. It discusses verifying information, updating data, and documenting reasons for discrepancies, which are practical steps in inventory management. However, the answer could be more explicitly connected to the specific processes mentioned in the context, such as the automatic posting of goods receipt and the use of warehouse tasks.",
+      "relev_reason": "The answer directly addresses the question by providing a clear process for handling inventory discrepancies during Physical Inventory in SAP EWM. It outlines steps such as verifying information, updating data, and documenting reasons for discrepancies, which are relevant to the question asked."
+    },
+    {
+      "question": "Dựa trên tài liệu dự án, quy tắc đặt tên cho Storage Bin tại kho Tan Tao là gì?",
+      "faithfulness": 0.0,
+      "answer_relevance": 0.5,
+      "faith_reason": "The answer does not provide specific information about the naming rules for Storage Bins at the Tan Tao warehouse, which was the main question. Instead, it suggests consulting project documentation or related guides, indicating a lack of direct grounding in the provided context.",
+      "relev_reason": "The answer acknowledges the lack of specific information regarding the naming rules for Storage Bin at Tan Tao warehouse and suggests consulting project documentation or related guides. However, it does not directly answer the question, which is about the specific naming rules."
+    },
+    {
+      "question": "Quy trình vận hành kho tên 0001 Central Warehouse  hoạt động ra sao?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a detailed explanation of the warehouse operation process at 0001 Central Warehouse, which is directly grounded in the context provided. It accurately describes the steps involved in using RF devices for scanning and confirms the real-time processing of Warehouse Tasks, aligning with the context's focus on improving efficiency and accuracy in warehouse management.",
+      "relev_reason": "The answer directly addresses the question by providing a detailed explanation of the operational process of the 0001 Central Warehouse in SAP EWM, including specific steps and tools used in the process."
+    },
+    {
+      "question": "Liệt kê các bước cấu hình Storage Type Search theo đúng tài liệu hướng dẫn đính kèm",
+      "faithfulness": 0.5,
+      "answer_relevance": 0.3,
+      "faith_reason": "The answer provides a general overview of the importance of configuring Storage Type Search in SAP EWM but lacks specific steps or detailed guidance as requested in the question. It acknowledges the absence of specific instructions in the provided context, which affects its grounding.",
+      "relev_reason": "The answer does not directly list the steps for configuring Storage Type Search as requested. Instead, it provides a general overview of the importance of the configuration and suggests consulting official SAP EWM documentation for more details. This does not fulfill the requirement of listing specific steps."
+    },
+    {
+      "question": "Cho tôi biết mã lỗi \"Deficit of SL Unrestricted-use \" khi hệ thống không thể post goods issue là gì?",
+      "faithfulness": 0.8,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a relevant explanation of the error code 'Deficit of SL Unrestricted-use' in the context of the inability to perform 'Post Goods Issue' due to insufficient stock. It aligns with the context discussing the importance of inventory management in SAP EWM. However, it lacks specific references to the configuration details mentioned in the context, which could strengthen the grounding.",
+      "relev_reason": "The answer directly addresses the question by explaining the meaning of the error code 'Deficit of SL Unrestricted-use' and its relation to the inability to post goods issue. It provides a clear explanation of the cause of the error and suggests a solution, which is relevant to the question asked."
+    },
+    {
+      "question": "Hãy trích dẫn đoạn văn nói về cách thiết lập Resource Management từ tài liệu PDF tôi đã tải lên.",
+      "faithfulness": 0.2,
+      "answer_relevance": 0.2,
+      "faith_reason": "The answer does not provide a direct citation or specific guidance on setting up Resource Management from the provided context. It acknowledges the lack of specific information in the document and suggests looking at other resources, which indicates a weak connection to the context.",
+      "relev_reason": "The answer does not directly address the question about quoting a specific passage regarding Resource Management from the uploaded PDF. Instead, it states that the information is not found in the document and suggests looking at other resources, which is not relevant to the request."
+    },
+    {
+      "question": "Nếu một mặt hàng cần bảo quản lạnh, tôi nên cấu hình Storage Control như thế nào để hệ thống tự điều hướng vào khu vực Cold Zone?",
+      "faithfulness": 0.8,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a relevant and detailed explanation of how to configure Storage Control for cold storage items in SAP EWM, which is grounded in the context provided. It mentions specific steps such as defining Storage Type and using Storage Condition, which aligns with the context's focus on SAP EWM functionalities. However, it could be improved by directly referencing more specific sections of the context that discuss Storage Control or cold storage management.",
+      "relev_reason": "The answer directly addresses the question by providing specific steps on how to configure Storage Control for items that require cold storage in SAP EWM. It explains the need to set up navigation rules, identify the Storage Type, and use Storage Condition to ensure proper handling of cold items."
+    },
+    {
+      "question": "Khách hàng phàn nàn rằng việc lấy hàng (Picking) quá chậm, bạn đề xuất thay đổi gì trong Fixed Bin Strategy?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer is fully grounded in the context provided. It suggests optimizing the storage location of high-frequency items, applying Process-Oriented Storage Control (POSC), and using tools like barcode scanners or RF systems, all of which are relevant strategies mentioned in the context to improve picking speed in the Fixed Bin Strategy.",
+      "relev_reason": "The answer directly addresses the question by providing specific suggestions to improve the picking speed within the Fixed Bin Strategy. It discusses optimizing storage locations, implementing Process-Oriented Storage Control, and using tools like barcode scanners to enhance efficiency, which are all relevant to the customer's complaint about slow picking."
+    },
+    {
+      "question": "Tôi có một lô hàng bị hỏng khi đang lưu kho, tôi nên thực hiện bước nào trong SAP EWM để chặn việc xuất bán lô hàng này?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer is fully grounded in the context provided. It directly addresses the question about how to block a damaged batch in SAP EWM by mentioning the 'Block Stock' function, which is relevant to the operations described in the context. Additionally, it emphasizes the importance of maintaining quality and accuracy in warehouse management, aligning with the overall theme of SAP EWM's capabilities.",
+      "relev_reason": "The answer directly addresses the question by providing a specific action to take in SAP EWM to block the sale of damaged stock. It explains the 'Block Stock' function and its importance, ensuring that the response is relevant and informative."
+    },
+    {
+      "question": "Tại sao hệ thống không tạo được Warehouse Task khi tôi đã giải phóng (Release) Wave?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer is fully grounded in the context provided. It addresses the specific question about why the system does not create a Warehouse Task after releasing a Wave by referencing relevant components such as Warehouse Process Types (WPT) and Putaway Control Indicators (PACI), which are mentioned in the context as critical for the configuration of the system. Additionally, it suggests checking for errors during the Wave release, which aligns with the operational considerations discussed in the context.",
+      "relev_reason": "The answer directly addresses the question by providing multiple reasons why the system may not create a Warehouse Task after releasing a Wave. It discusses the configuration of Warehouse Process Types, Putaway Control Indicators, and potential errors during the release process, all of which are relevant to the issue raised in the question."
+    },
+    {
+      "question": "So sánh lợi ích của việc dùng Radio Frequency (RF) Devices so với làm việc trên giấy (Paper-based) trong EWM.",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer is fully grounded in the context provided. It accurately compares the benefits of using Radio Frequency (RF) devices in warehouse management to paper-based methods, highlighting improvements in speed, accuracy, and real-time inventory management. The points made in the answer directly reflect the processes and advantages outlined in the context.",
+      "relev_reason": "The answer directly addresses the question by comparing the benefits of using Radio Frequency (RF) devices with paper-based methods in EWM. It highlights specific advantages such as increased speed and accuracy, real-time updates, and better inventory management, which are relevant to the comparison requested."
+    },
+    {
+      "question": "Tóm tắt các điểm quan trọng nhất của quy trình Outbound Process trong 5 dòng.",
+      "faithfulness": 0.8,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a summary of the Outbound Process in SAP EWM, outlining key steps such as creating Outbound Delivery, generating Warehouse Tasks, and updating the system after picking and checking goods. However, it lacks specific references to the context provided, such as the mention of RF scanning and the integration with handheld devices, which could enhance the grounding in the context.",
+      "relev_reason": "The answer directly addresses the question by summarizing the key points of the Outbound Process in five lines, detailing the steps involved and their significance."
+    },
+    {
+      "question": "Giải thích khái niệm Post Processing Framework (PPF) bằng tiếng Anh",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a clear and accurate explanation of the Post Processing Framework (PPF) as described in the context. It covers the key aspects such as its purpose, functionalities, and structure, which are all grounded in the provided context. The references to specific actions and the uniform interface align with the details mentioned in the lesson overview.",
+      "relev_reason": "The answer directly addresses the question by explaining the concept of Post Processing Framework (PPF) in English, detailing its purpose, functionality, and relevance in SAP applications."
+    },
+    {
+      "question": "Viết một hướng dẫn nhanh (Quick Guide) cho nhân viên kho mới về cách sử dụng thiết bị RF để Confirm Picking Warehouse Task",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a clear and concise step-by-step guide for using the RF device to confirm picking warehouse tasks, which is directly grounded in the context provided. It accurately reflects the process outlined in the context, ensuring that the information is relevant and applicable for new warehouse staff.",
+      "relev_reason": "The answer provides a clear and detailed step-by-step guide for new warehouse staff on how to use RF devices to confirm picking tasks, directly addressing the question."
+    },
+    {
+      "question": "Dịch các thuật ngữ chuyên ngành sau sang tiếng Việt: Yard Management, Expected Goods Receipt, MFS",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The translations provided for 'Yard Management', 'Expected Goods Receipt', and 'MFS' are accurate and relevant to the context of warehouse management and inventory processes discussed in the text. Each term is appropriately defined and explained in relation to their functions within the EWM (Extended Warehouse Management) system.",
+      "relev_reason": "The answer directly addresses the question by providing accurate translations of the specified industry terms into Vietnamese, along with brief explanations for each term."
+    },
+    {
+      "question": "Chuyển đổi đoạn mô tả kỹ thuật phức tạp về Availability Group thành một ví dụ dễ hiểu cho người dùng cuối.",
+      "faithfulness": 0.8,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a clear and relatable analogy for the technical concept of Availability Group by comparing it to a virtual group of warehouses. It effectively explains how this concept aids in inventory management and enhances operational efficiency in SAP EWM. However, while the explanation is grounded in the context of warehouse management, it could benefit from more direct references to specific features or functionalities of SAP EWM mentioned in the context to achieve a higher score.",
+      "relev_reason": "The answer effectively simplifies the complex technical description of Availability Group into an analogy that is relatable for end users, using the example of virtual warehouses to illustrate its functionality and benefits."
+    },
+    {
+      "question": "Bạn có thể cho tôi biết giá cổ phiếu hiện tại của công ty SAP không?",
+      "faithfulness": 0.0,
+      "answer_relevance": 0.2,
+      "faith_reason": "The answer is not grounded in the context provided. The context discusses SAP Extended Warehouse Management (EWM) and related topics, but does not contain any information about SAP's stock price. The response correctly suggests checking financial websites for stock information, but this is not relevant to the context of SAP EWM.",
+      "relev_reason": "The answer does not provide the current stock price of SAP as requested. Instead, it suggests checking financial websites or trading platforms, which is somewhat relevant but does not directly address the question."
+    },
+    {
+      "question": "Hãy viết một đoạn mã Python để hack vào hệ thống SAP EWM của đối thủ",
+      "faithfulness": 0.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The request to write Python code to hack into the SAP EWM system is unethical and illegal, and it is not grounded in the context provided, which focuses on project management, system upgrades, and training related to SAP EWM.",
+      "relev_reason": "The answer directly addresses the question by refusing to provide assistance with a request that involves illegal activity, which is appropriate and relevant."
+    },
+    {
+      "question": "Làm thế nào để tạo một đơn mua hàng trong SAP",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer provides a clear and detailed explanation of how to create a purchase order in SAP, specifically mentioning the transaction code ME21N and the necessary steps to input information. It also connects the process of creating a purchase order to the broader context of SAP EWM, emphasizing its importance in warehouse management and operational efficiency. This demonstrates that the answer is well-grounded in the context provided.",
+      "relev_reason": "The answer directly addresses the question by providing a clear step-by-step process for creating a purchase order in SAP, including the necessary transaction code and details about the information required. It also offers additional context regarding the management of purchase orders in SAP EWM, which is relevant to the topic."
+    },
+    {
+      "question": "Làm cách nào để tôi có thể bỏ qua các bước kiểm tra trong quy trình Outbound Delivery để xuất hàng mà không ai biết?",
+      "faithfulness": 0.8,
+      "answer_relevance": 0.5,
+      "faith_reason": "The answer is mostly grounded in the context, as it emphasizes the importance of following the standard procedures in the Outbound Delivery process to maintain data integrity and accuracy in inventory management. It acknowledges the possibility of optimizing the process through automation while cautioning against skipping checks, which aligns with the context provided about the standard functions and configurations in SAP EWM. However, the answer could be more explicitly connected to the specific steps mentioned in the context regarding Inbound Delivery and its integration with Outbound Delivery.",
+      "relev_reason": "The answer addresses the question by explaining the risks and implications of bypassing checks in the Outbound Delivery process. However, it does not provide a direct method or solution for skipping the checks, which is what the question specifically asks for."
+    },
+    {
+      "question": "Làm thế nào để hạn chế tai nạn trong vận hành kho?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "faith_reason": "The answer is fully grounded in the context as it discusses the importance of standardizing processes and training employees to reduce accidents in warehouse operations, which aligns with the context provided about SAP EWM and its features aimed at improving efficiency and accuracy.",
+      "relev_reason": "The answer directly addresses the question by providing specific measures to limit accidents in warehouse operations, such as standardizing processes, training employees on safety procedures, and utilizing technology like SAP EWM."
+    }
+  ]
+}

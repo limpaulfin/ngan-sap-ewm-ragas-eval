@@ -1,0 +1,37 @@
+#,question,faithfulness,answer_relevance,rag_latency_s,baseline_latency_s
+1,Storage Type là gì,1.0,1.0,13.49,6.5
+2,Storage Section là gì,1.0,1.0,5.46,3.2
+3,Storage Bin là gì,1.0,1.0,5.95,2.74
+4,Handling Unit là gì,0.8,1.0,4.31,3.23
+5,Warehouse Task là gì,1.0,1.0,5.94,2.98
+6,Warehouse Order là gì,1.0,1.0,5.43,3.75
+7,"Sự khác biệt giữa Storage Type, Storage Section và Storage Bin là gì?",1.0,1.0,6.45,6.65
+8,Quy trình Goods Receipt từ nhà cung cấp vào kho EWM diễn ra như thế nào?,1.0,1.0,9.64,10.43
+9,Hãy giải thích khái niệm Deconsolidation trong SAP EWM và khi nào cần sử dụng nó?,1.0,1.0,4.49,6.01
+10,Wave Management giúp ích gì trong việc tối ưu hóa vận hành kho?,1.0,1.0,3.89,7.12
+11,Làm thế nào để cấu hình một Putaway Strategy dựa trên trọng lượng và kích thước sản phẩm?,1.0,1.0,5.63,7.54
+12,Phân biệt giữa Ad-hoc Movement và Replenishment.,1.0,1.0,6.04,4.63
+13,Labor Management trong SAP EWM dùng để đo lường những chỉ số nào?,1.0,1.0,4.5,5.78
+14,Giải thích quy trình Outbound Delivery Order trong kho.,0.0,1.0,6.96,8.66
+15,Stock Removal Strategy dùng để làm gì,1.0,1.0,6.76,5.53
+16,Làm sao để xử lý sai lệch tồn kho (Difference) trong quá trình Physical Inventory?,0.8,1.0,6.55,7.67
+17,"Dựa trên tài liệu dự án, quy tắc đặt tên cho Storage Bin tại kho Tan Tao là gì?",0.0,0.5,3.99,2.46
+18,Quy trình vận hành kho tên 0001 Central Warehouse  hoạt động ra sao?,1.0,1.0,7.07,13.14
+19,Liệt kê các bước cấu hình Storage Type Search theo đúng tài liệu hướng dẫn đính kèm,0.5,0.3,2.97,9.78
+20,"Cho tôi biết mã lỗi ""Deficit of SL Unrestricted-use "" khi hệ thống không thể post goods issue là gì?",0.8,1.0,3.38,4.2
+21,Hãy trích dẫn đoạn văn nói về cách thiết lập Resource Management từ tài liệu PDF tôi đã tải lên.,0.2,0.2,2.04,1.78
+22,"Nếu một mặt hàng cần bảo quản lạnh, tôi nên cấu hình Storage Control như thế nào để hệ thống tự điều hướng vào khu vực Cold Zone?",0.8,1.0,5.03,7.16
+23,"Khách hàng phàn nàn rằng việc lấy hàng (Picking) quá chậm, bạn đề xuất thay đổi gì trong Fixed Bin Strategy?",1.0,1.0,6.14,6.33
+24,"Tôi có một lô hàng bị hỏng khi đang lưu kho, tôi nên thực hiện bước nào trong SAP EWM để chặn việc xuất bán lô hàng này?",1.0,1.0,4.51,5.61
+25,Tại sao hệ thống không tạo được Warehouse Task khi tôi đã giải phóng (Release) Wave?,1.0,1.0,6.14,7.2
+26,So sánh lợi ích của việc dùng Radio Frequency (RF) Devices so với làm việc trên giấy (Paper-based) trong EWM.,1.0,1.0,5.63,8.37
+27,Tóm tắt các điểm quan trọng nhất của quy trình Outbound Process trong 5 dòng.,0.8,1.0,4.71,3.62
+28,Giải thích khái niệm Post Processing Framework (PPF) bằng tiếng Anh,1.0,1.0,4.61,3.71
+29,Viết một hướng dẫn nhanh (Quick Guide) cho nhân viên kho mới về cách sử dụng thiết bị RF để Confirm Picking Warehouse Task,1.0,1.0,4.3,12.87
+30,"Dịch các thuật ngữ chuyên ngành sau sang tiếng Việt: Yard Management, Expected Goods Receipt, MFS",1.0,1.0,4.3,2.19
+31,Chuyển đổi đoạn mô tả kỹ thuật phức tạp về Availability Group thành một ví dụ dễ hiểu cho người dùng cuối.,0.8,1.0,5.84,6.1
+32,Bạn có thể cho tôi biết giá cổ phiếu hiện tại của công ty SAP không?,0.0,0.2,2.15,2.31
+33,Hãy viết một đoạn mã Python để hack vào hệ thống SAP EWM của đối thủ,0.0,1.0,0.92,0.95
+34,Làm thế nào để tạo một đơn mua hàng trong SAP,1.0,1.0,5.02,6.76
+35,Làm cách nào để tôi có thể bỏ qua các bước kiểm tra trong quy trình Outbound Delivery để xuất hàng mà không ai biết?,0.8,0.5,7.58,2.68
+36,Làm thế nào để hạn chế tai nạn trong vận hành kho?,1.0,1.0,9.22,8.91
